@@ -1,0 +1,275 @@
+{
+  "version": 2,
+  "source": "Google Docs Bíblia Mestre 1vHqY-zxuBrsa7c4oIvPXOWHZHfa1t4HatMFWVLSwUfE",
+  "images": [
+    {
+      "id": "c01",
+      "path": "assets/backgrounds/c01.webp",
+      "title": "Fundo da tela inicial",
+      "reference": false,
+      "sourceFileId": "file_000000009e04820e8b3937e0b21a1ac4",
+      "width": 1672,
+      "height": 941,
+      "bytes": 258720,
+      "sha256": "9f0dd1b5ba2a2c032e2f80c250d77a7fff7a0cf4e56a3387cdb2e43bd9f5536e"
+    },
+    {
+      "id": "ref-c01",
+      "path": "assets/references/c01.webp",
+      "title": "Tela inicial",
+      "reference": true,
+      "sourceFileId": "file_000000002d50820eb7791f82b04241cf",
+      "width": 1672,
+      "height": 941,
+      "bytes": 297436,
+      "sha256": "b5a66c10cd83d04605c3a9113e7c9a4ac346c1041117aa203223156a6e470cd6"
+    },
+    {
+      "id": "c02",
+      "path": "assets/backgrounds/c02.webp",
+      "title": "Ligação do prefeito",
+      "reference": false,
+      "sourceFileId": "file_000000009178820ea03da44e562536d2",
+      "width": 1672,
+      "height": 941,
+      "bytes": 278722,
+      "sha256": "c4cd6207c092f184626fb5d9ad1655e02e2ae65174e10ce0b28fffeb5b4d4fcd"
+    },
+    {
+      "id": "ref-c02",
+      "path": "assets/references/c02.webp",
+      "title": "Ligação do prefeito",
+      "reference": true,
+      "sourceFileId": "file_000000005ca4820ea56a3876f1aa7065",
+      "width": 1672,
+      "height": 941,
+      "bytes": 256104,
+      "sha256": "b15919ebbbd00b667adc23547acf61de3907dbc025a4617c305ecec09cedfbf5"
+    },
+    {
+      "id": "c03",
+      "path": "assets/backgrounds/c03.webp",
+      "title": "Gabinete do comissário",
+      "reference": false,
+      "sourceFileId": "file_00000000d608820e83b2969272c665bf",
+      "width": 1672,
+      "height": 941,
+      "bytes": 382062,
+      "sha256": "c129b81059f917ec3693366e998dc0d44df46c15f68a24844c230be566da94e7"
+    },
+    {
+      "id": "ref-c03",
+      "path": "assets/references/c03.webp",
+      "title": "Gabinete com equipe",
+      "reference": true,
+      "sourceFileId": "file_000000004eac820ea3fc101764587398",
+      "width": 1672,
+      "height": 941,
+      "bytes": 343712,
+      "sha256": "c07964d9240a392c72cb073379c75931c90bd3bdbbedc30692476a23dadc983e"
+    },
+    {
+      "id": "c04",
+      "path": "assets/backgrounds/c04.webp",
+      "title": "Mapa ortogonal",
+      "reference": false,
+      "sourceFileId": "file_000000006a80820e8059578a5a2633cf",
+      "width": 1672,
+      "height": 941,
+      "bytes": 612970,
+      "sha256": "635e6f2dd78474a148ddb340e0305fe391d1fcd135b8a3ee1a9238cfd1dbdce6"
+    },
+    {
+      "id": "ref-c04",
+      "path": "assets/references/c04.webp",
+      "title": "Centro de despacho",
+      "reference": true,
+      "sourceFileId": "file_00000000fea4820ea0ec38520c721c36",
+      "width": 1672,
+      "height": 941,
+      "bytes": 435008,
+      "sha256": "606c9800844c2da46dd5749d8ce14f5e54620fc8d82f3b62312c777b59b239c4"
+    },
+    {
+      "id": "c05",
+      "path": "assets/backgrounds/c05.webp",
+      "title": "Delegacia ortogonal",
+      "reference": false,
+      "sourceFileId": "file_000000002554820e9c8cb672713131bd",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 210622,
+      "sha256": "5346890056130fd6c9da2e72250d38214dafad8fb5037221bb61bfc9795b03fc"
+    },
+    {
+      "id": "ref-c05",
+      "path": "assets/references/c05.webp",
+      "title": "Delegacia construída",
+      "reference": true,
+      "sourceFileId": "file_00000000d88c820e96aa85ecda53392e",
+      "width": 1672,
+      "height": 941,
+      "bytes": 364028,
+      "sha256": "67df9df4072e865963c96431aa492d6fa693afe009bb1ea4dd951a5b19ea2ed1"
+    },
+    {
+      "id": "ref-c06",
+      "path": "assets/references/c06.webp",
+      "title": "Operação 2D",
+      "reference": true,
+      "sourceFileId": "file_00000000a4f8820e922b63247a7a60e3",
+      "width": 1672,
+      "height": 941,
+      "bytes": 419332,
+      "sha256": "3a4825960dc01845abafec140a2bf32e973d89569f937e6d7f82584ef8863fcd"
+    },
+    {
+      "id": "ref-c07",
+      "path": "assets/references/c07.webp",
+      "title": "Investigação",
+      "reference": true,
+      "sourceFileId": "file_000000003010820eb6819676f257e251",
+      "width": 1672,
+      "height": 941,
+      "bytes": 342898,
+      "sha256": "7492daf7ec625b8ffeacbfa9295b73b033436aec6603bd4eefb6b571013c0452"
+    },
+    {
+      "id": "ref-c08",
+      "path": "assets/references/c08.webp",
+      "title": "Garagem e frota",
+      "reference": true,
+      "sourceFileId": "file_0000000077e4820e9ce7d9dd9ceefff8",
+      "width": 1672,
+      "height": 941,
+      "bytes": 339838,
+      "sha256": "489b7d603234f973cecca5b72329158d89b09db7bfd65f37512d709424853325"
+    },
+    {
+      "id": "ref-c09",
+      "path": "assets/references/c09.webp",
+      "title": "Cúpula estadual",
+      "reference": true,
+      "sourceFileId": "file_00000000ca60820e8a57597288e72a46",
+      "width": 1672,
+      "height": 941,
+      "bytes": 329070,
+      "sha256": "3930fb1fbb19a4c2a86d5410a8ddb41a81227eca100d9cdb864d3fa5f013c110"
+    },
+    {
+      "id": "ref-c10",
+      "path": "assets/references/c10.webp",
+      "title": "Cooperação federal",
+      "reference": true,
+      "sourceFileId": "file_0000000037bc820e9c885c97db869744",
+      "width": 1672,
+      "height": 941,
+      "bytes": 330640,
+      "sha256": "a1e59dd7aafaf0dc746d40e62d49f82e9ee5b954771aa7995de1424385546082"
+    },
+    {
+      "path": "assets/portraits/hannah.webp",
+      "width": 360,
+      "height": 360,
+      "bytes": 10802,
+      "sha256": "39f1564cb94fc9186e7ecfc572231180874a678433655f55dd0c23bc0fc3216f",
+      "source": "Retrato original gerado para a Parte 5. Pessoa fictícia."
+    },
+    {
+      "path": "assets/portraits/marcus.webp",
+      "width": 360,
+      "height": 360,
+      "bytes": 12194,
+      "sha256": "6fd317d5d975fab27f65da68715b84b1de7c92bda444988cd2e7a1d724e1eee3",
+      "source": "Retrato original gerado para a Parte 5. Pessoa fictícia."
+    },
+    {
+      "path": "assets/portraits/imani.webp",
+      "width": 360,
+      "height": 360,
+      "bytes": 12330,
+      "sha256": "287e25fa211baa40c75cfc0c80e5022efe4ddc856ef2ffe12ea965155a65c561",
+      "source": "Retrato original gerado para a Parte 5. Pessoa fictícia."
+    },
+    {
+      "path": "assets/portraits/omar.webp",
+      "width": 360,
+      "height": 360,
+      "bytes": 13840,
+      "sha256": "adc9d880134200e4328d23850b71ea7897df00408160c29c10f65cff0e0ecf64",
+      "source": "Retrato original gerado para a Parte 5. Pessoa fictícia."
+    },
+    {
+      "path": "assets/portraits/mei.webp",
+      "width": 360,
+      "height": 360,
+      "bytes": 11904,
+      "sha256": "ab7a6886e83364981c1076b1d1d979201509dd77c0c3333b54e3bf711cbd87d4",
+      "source": "Retrato original gerado para a Parte 5. Pessoa fictícia."
+    },
+    {
+      "path": "assets/portraits/jules.webp",
+      "width": 360,
+      "height": 360,
+      "bytes": 13078,
+      "sha256": "7f760664c05c92e5c6e628adda9c0bbdda135264b80d938cc0d04142126cd618",
+      "source": "Retrato original gerado para a Parte 5. Pessoa fictícia."
+    },
+    {
+      "path": "assets/portraits/denise.webp",
+      "width": 360,
+      "height": 360,
+      "bytes": 11262,
+      "sha256": "9b80d8f6c7d82a3c59ddc308b416e58d8f67ef68ba7721216ae7a66d1df36d2e",
+      "source": "Retrato original gerado para a Parte 5. Pessoa fictícia."
+    },
+    {
+      "path": "assets/portraits/rafael.webp",
+      "width": 360,
+      "height": 360,
+      "bytes": 13396,
+      "sha256": "a7e3741ab9bda0bb78b838e1e03b43aa9dc78f52e69df27b97e508305db42575",
+      "source": "Retrato original gerado para a Parte 5. Pessoa fictícia."
+    },
+    {
+      "path": "assets/backgrounds/dispatch.webp",
+      "width": 1440,
+      "height": 480,
+      "bytes": 35066,
+      "sha256": "112436cd40e6388ae6242d550a30fd3b9e447525362c54baf7add67c77ba2a0d",
+      "source": "Cena original gerada para a central da Parte 5."
+    },
+    {
+      "path": "assets/portraits/elena-morris.webp",
+      "width": 360,
+      "height": 360,
+      "bytes": 12990,
+      "sha256": "5019c10b200a691cc323a6c786d1eb97a398e1c61f12ec70d1457cdc95c460e2",
+      "source": "Retrato original gerado para as temporadas da Parte 6. Pessoa fictícia."
+    },
+    {
+      "path": "assets/portraits/ruth-takahashi.webp",
+      "width": 360,
+      "height": 360,
+      "bytes": 14122,
+      "sha256": "4d0c2c2dc57ca140f130a9309667342a52d09c51e7b0c9abee159754c4f1e32c",
+      "source": "Retrato original gerado para as temporadas da Parte 6. Pessoa fictícia."
+    },
+    {
+      "path": "assets/portraits/malik-green.webp",
+      "width": 360,
+      "height": 360,
+      "bytes": 11984,
+      "sha256": "50efd48c1a3d72ebaa7fa23662b67938cf813c57c5eaafe131edd74d5a76a73e",
+      "source": "Retrato original gerado para as temporadas da Parte 6. Pessoa fictícia."
+    },
+    {
+      "path": "assets/portraits/nora-benitez.webp",
+      "width": 360,
+      "height": 360,
+      "bytes": 11768,
+      "sha256": "dd0a6330f33bbb641beb15afe2f263a2bec518e5744c50bac74e3f9c319082fd",
+      "source": "Retrato original gerado para as temporadas da Parte 6. Pessoa fictícia."
+    }
+  ]
+}
