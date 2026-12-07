@@ -1,0 +1,72 @@
+{
+  "version": "1.3.0",
+  "status": "PASS",
+  "baseVersion": "1.2.0",
+  "unitAndIntegration": {
+    "passed": 57,
+    "failed": 0
+  },
+  "sourceCheck": {
+    "modules": 27,
+    "hashedImages": 28,
+    "result": "PASS"
+  },
+  "stress": {
+    "legacyEconomySeeds": 100,
+    "daysPerSeed": 365,
+    "managedCareerSeeds": 10,
+    "longCareerDays": 1825
+  },
+  "chromium": {
+    "result": "PASS",
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "width": 390,
+        "height": 844
+      },
+      {
+        "width": 360,
+        "height": 640
+      }
+    ],
+    "report": "qa/browser-report.json"
+  },
+  "seasonBrowserFlow": {
+    "result": "PASS",
+    "viewport": {
+      "width": 360,
+      "height": 640
+    },
+    "steps": [
+      "Decisão PT/EN por toque, custo e dossiê salvo",
+      "Dossiê chega à central, entrevista completa e confirmação agendada",
+      "Retomada do save preserva escolha e prazo de retorno",
+      "Retorno chega no horário com a mesma pessoa e relato diferente"
+    ]
+  },
+  "portableHtml": {
+    "result": "PASS",
+    "mode": "HTML integral servido ao navegador sem rede externa",
+    "sha256": "528a4ea9e09958bfb5bd0ea7cb388ae2639c255bebc4f2a9c4e60b30cee03fd5",
+    "externalRequests": []
+  },
+  "localPwaAndController": {
+    "result": "PASS",
+    "viewport": "390x844",
+    "serviceWorker": "activated",
+    "cachedResources": 63,
+    "offlineReload": true,
+    "portraitOffline": true,
+    "controller": "A confirmado por evento simulado em Gamepad API",
+    "pageErrors": []
+  },
+  "priorVersionBackup": {
+    "version": "1.2.0",
+    "preservedActiveInterview": true
+  },
+  "physicalDevicesTested": false
+}

@@ -1,0 +1,14 @@
+{
+  "name": "comissario-cidade-em-colapso",
+  "version": "1.3.0",
+  "private": true,
+  "type": "module",
+  "description": "Parte 6 — Temporadas da carreira de Comissário: Cidade em Colapso",
+  "scripts": {
+    "test": "node --test --test-isolation=none tests/*.test.mjs",
+    "check": "node --experimental-vm-modules scripts/check.mjs",
+    "preview": "python3 -m http.server 4173 --bind 127.0.0.1",
+    "package": "node scripts/package.mjs"
+  },
+  "engines": { "node": ">=24" }
+}

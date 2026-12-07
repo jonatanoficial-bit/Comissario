@@ -1,0 +1,11 @@
+{
+  "name": "COMISSÁRIO — CIDADE EM COLAPSO",
+  "version": "1.3.0",
+  "lot": 6,
+  "build": "parte6-temporadas-da-carreira",
+  "baseVersion": "1.2.0",
+  "schemaVersion": 6,
+  "runtime": "HTML, CSS e módulos ES sem dependências de execução",
+  "tests": "TEST_RESULTS.json",
+  "productionPlan": "PLANO-COMERCIAL.md"
+}
